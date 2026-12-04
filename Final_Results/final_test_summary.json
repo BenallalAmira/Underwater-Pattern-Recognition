@@ -1,0 +1,14 @@
+{
+    "evaluation": "Final Test Evaluation",
+    "test_samples": 110,
+    "valid_pixels": 7208960,
+    "method": "Class_Aware + Horizontal Flip TTA",
+    "metrics": {
+        "accuracy": 0.8025333751331676,
+        "macro_precision": 0.7461355125201915,
+        "macro_recall": 0.6911327411978064,
+        "macro_f1": 0.7088232653615423,
+        "mean_iou": 0.5640327594178536,
+        "mean_dice": 0.7088232653615423
+    }
+}

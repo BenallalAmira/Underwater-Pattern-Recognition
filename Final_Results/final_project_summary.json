@@ -1,0 +1,67 @@
+{
+    "project": {
+        "name": "SUIM Underwater Semantic Segmentation",
+        "task": "8-class semantic segmentation",
+        "dataset": "SUIM",
+        "image_size": "256x256",
+        "num_classes": 8,
+        "data_split": {
+            "train": 1190,
+            "validation": 298,
+            "test": 110,
+            "labeled_train": 238,
+            "unlabeled_train": 952
+        }
+    },
+    "final_model": {
+        "name": "DINOv2 ViT-S/14 + CNN Decoder",
+        "encoder": "facebook/dinov2-small",
+        "encoder_frozen": true,
+        "selected_hidden_states": [
+            3,
+            6,
+            9,
+            12
+        ],
+        "decoder": "CNN decoder",
+        "num_classes": 8,
+        "best_epoch": 17,
+        "checkpoint": "/content/drive/MyDrive/SUIM_Project/Checkpoints/DINOv2/best_dinov2_vits14.pth"
+    },
+    "validation_metrics": {
+        "accuracy": 0.817422,
+        "macro_precision": 0.717276,
+        "macro_recall": 0.744918,
+        "macro_f1": 0.726822,
+        "mean_iou": 0.600323,
+        "mean_dice": 0.726822
+    },
+    "test_metrics": {
+        "accuracy": 0.840976,
+        "macro_precision": 0.774797,
+        "macro_recall": 0.799778,
+        "macro_f1": 0.784983,
+        "mean_iou": 0.658814,
+        "mean_dice": 0.784983
+    },
+    "baseline_comparison": {
+        "baseline": "ResNet18 Class-Aware + Horizontal Flip TTA",
+        "baseline_test_miou": 0.564033,
+        "dinov2_test_miou": 0.658814,
+        "miou_gain_percentage_points": 9.4781
+    },
+    "tta_experiment": {
+        "method": "Horizontal Flip TTA",
+        "test_accuracy": 0.842023,
+        "test_macro_f1": 0.779391,
+        "test_miou": 0.652362,
+        "selected": false,
+        "reason": "Lower mIoU and macro F1 than original DINOv2"
+    },
+    "final_decision": {
+        "selected_model": "DINOv2 Original",
+        "tta_enabled": false,
+        "selection_metric": "Test mIoU",
+        "test_set_size": 110
+    }
+}

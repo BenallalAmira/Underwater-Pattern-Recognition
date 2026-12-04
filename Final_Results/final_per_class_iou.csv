@@ -1,0 +1,9 @@
+Class,Class_Aware,Focal_Dice,Augmented,Class_Aware_TTA,Ensemble_3_Models
+Background,0.8069,0.81,0.813,0.8152,0.8089
+Human divers,0.5485,0.5488,0.5456,0.5698,0.5726
+Aquatic plants,0.1442,0.1485,0.1475,0.1531,0.1416
+Wrecks and ruins,0.5866,0.5864,0.5866,0.5849,0.563
+Robots,0.2419,0.2388,0.2487,0.3258,0.3242
+Reefs and invertebrates,0.6998,0.6981,0.7037,0.7056,0.7017
+Fish and vertebrates,0.5766,0.5745,0.5682,0.5798,0.5664
+Sea-floor and rocks,0.4418,0.4472,0.4415,0.4313,0.437

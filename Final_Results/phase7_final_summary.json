@@ -1,0 +1,31 @@
+{
+    "best_validation_model": "Class_Aware + Horizontal Flip TTA",
+    "best_validation_accuracy": 0.7927874878748952,
+    "best_validation_macro_f1": 0.6604182776441014,
+    "best_validation_mIoU": 0.5206899282998222,
+    "best_validation_dice": 0.6604182776441014,
+    "best_ensemble": "Weighted B",
+    "weighted_b_weights": [
+        0.5,
+        0.3,
+        0.2
+    ],
+    "weighted_b_mIoU": 0.5147,
+    "robustness_conditions": [
+        "Clean",
+        "Low_Light",
+        "Blur",
+        "Color_Distortion",
+        "Gaussian_Noise"
+    ],
+    "ablation_configurations": [
+        "Class_Aware",
+        "Class_Aware_TTA",
+        "Soft_Voting",
+        "Weighted_B",
+        "Without_Class_Aware",
+        "Without_Focal_Dice",
+        "Without_Augmented"
+    ],
+    "note": "All reported metrics are validation results, not test-set results."
+}
