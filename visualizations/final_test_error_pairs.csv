@@ -1,0 +1,53 @@
+True_Class,Predicted_Class,Incorrect_Pixels,Percentage_of_True_Class
+Aquatic plants,Reefs and invertebrates,105915,40.86463336998669
+Robots,Human divers,16474,36.06234403047152
+Wrecks and ruins,Reefs and invertebrates,145726,24.28811194871906
+Sea-floor and rocks,Background,220426,17.149597024226786
+Fish and vertebrates,Reefs and invertebrates,88930,16.0594776742019
+Sea-floor and rocks,Reefs and invertebrates,150098,11.677933701752025
+Robots,Background,4311,9.436977365264218
+Reefs and invertebrates,Sea-floor and rocks,109359,8.047144216356545
+Human divers,Fish and vertebrates,16945,8.023656647157983
+Aquatic plants,Sea-floor and rocks,20122,7.763566564423095
+Aquatic plants,Background,18029,6.9560352643864425
+Aquatic plants,Wrecks and ruins,17292,6.6716823890271435
+Wrecks and ruins,Sea-floor and rocks,29098,4.849755578852279
+Fish and vertebrates,Background,20431,3.6895444547578893
+Human divers,Background,7583,3.5906396196753607
+Fish and vertebrates,Sea-floor and rocks,17517,3.1633180076351595
+Reefs and invertebrates,Background,42599,3.1346326911600544
+Background,Reefs and invertebrates,78380,2.7075481800564445
+Wrecks and ruins,Background,15416,2.5693804386413754
+Reefs and invertebrates,Fish and vertebrates,31295,2.3028317582538067
+Human divers,Robots,4428,2.096710040343201
+Fish and vertebrates,Wrecks and ruins,11444,2.0666216406563205
+Reefs and invertebrates,Wrecks and ruins,25859,1.9028255771428404
+Human divers,Reefs and invertebrates,3982,1.8855237987006839
+Wrecks and ruins,Aquatic plants,11285,1.8808678159099583
+Wrecks and ruins,Robots,8338,1.3896921443559798
+Sea-floor and rocks,Wrecks and ruins,17763,1.3819980035991233
+Background,Sea-floor and rocks,39174,1.35322138817978
+Wrecks and ruins,Fish and vertebrates,8035,1.3391912185056727
+Aquatic plants,Fish and vertebrates,3237,1.2489148677585509
+Robots,Fish and vertebrates,550,1.203975307560965
+Wrecks and ruins,Human divers,7009,1.1681880834481966
+Fish and vertebrates,Aquatic plants,6413,1.1580954719965906
+Human divers,Wrecks and ruins,2333,1.1047029187264428
+Sea-floor and rocks,Fish and vertebrates,14120,1.0985650965951486
+Fish and vertebrates,Human divers,5507,0.994484915684582
+Sea-floor and rocks,Aquatic plants,12498,0.972370154195904
+Background,Human divers,24626,0.8506772324836693
+Reefs and invertebrates,Aquatic plants,7713,0.5675584390928778
+Background,Wrecks and ruins,16385,0.5660012366703859
+Background,Fish and vertebrates,14697,0.5076911916597291
+Sea-floor and rocks,Human divers,4953,0.3853536064756211
+Background,Aquatic plants,8822,0.3047459816848425
+Reefs and invertebrates,Human divers,3367,0.24775953123631786
+Fish and vertebrates,Robots,951,0.171736908446711
+Background,Robots,3334,0.11516924766915267
+Human divers,Sea-floor and rocks,86,0.04072201072030608
+Sea-floor and rocks,Robots,335,0.026063690322901893
+Reefs and invertebrates,Robots,316,0.023252750778341682
+Robots,Reefs and invertebrates,8,0.01751236810997767
+Robots,Sea-floor and rocks,5,0.010945230068736045
+Aquatic plants,Human divers,10,0.0038582479695970055
